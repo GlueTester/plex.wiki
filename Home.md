@@ -1,10 +1,11 @@
 Welcome to the plex wiki!
 
-![1 - la9AMzt](https://github.com/user-attachments/assets/f642f5fe-ffca-422f-9a2f-dd89b84f4a86)
-![2 - GCqMTlh](https://github.com/user-attachments/assets/78de5b32-d66c-4e2e-bd78-d545040eeb8c)
-![3 - xLjSLZq](https://github.com/user-attachments/assets/7627c6e2-4ea3-4b3a-a2d0-765ff901bc38)
-![4 - MYKlYgb](https://github.com/user-attachments/assets/7a70fc51-ab98-4591-9cc2-c2db08973511)
-![5 - 06i7Bdp](https://github.com/user-attachments/assets/0b1a19e6-4aef-4d76-8789-afaea507356b)
-![6 - dfuPwUp](https://github.com/user-attachments/assets/18e21d79-0a15-429c-bfe1-3bf3cf7d9d74)
-![7 - YrGTzLU](https://github.com/user-attachments/assets/443cd66c-7691-4e2d-a4c1-e352a1776b23)
-![8 - fnfq7FS](https://github.com/user-attachments/assets/64070596-39c8-46f3-9bc0-ed305ca5d79d)
+
+## FAQ:   
+* Mobile Playback Fee: There's a one-time fee for unlocking mobile playback.   
+* Account Sharing: Please don’t share your account. If you have friends interested in joining, let me know, and I'll send them an invitation.  
+* Movie Requests: Movie requests are coming soon! If you have a specific title in mind, just let me know.   
+* Reporting Issues:  If you encounter any issues, please report them so they can be addressed promptly.   
+* Best Experience with Plex:**  For the best experience with Plex, follow the instructions provided for each platform or device.   
+* Platform Improvements & Downtime:** I’m an independent streaming service provider and always working on improvements. Occasionally, there may be downtime for upgrades, but this helps enhance the platform and provide a top-tier experience.
+* Patience & Library Quality: As a one-person team, my resources and turnaround time aren’t like regular streaming services, so please be patient. But hey, I still have the best library!  
